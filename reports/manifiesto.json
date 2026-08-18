@@ -1,5 +1,5 @@
 {
-    "fecha_iso": "2026-08-18T01:01:54",
+    "fecha_iso": "2026-08-18T03:15:47",
     "version_python": "3.12.13 (main, Mar  4 2026, 09:23:07) [GCC 11.4.0]",
     "version_pandas": "2.2.2",
     "version_numpy": "2.0.2",
@@ -15,5 +15,5 @@
     "filas_finales": 5,
     "columnas_finales": 10,
     "sha256_csv": "29be6ae7be40836100b0d3eae6bdefe3babdcee7265f7e45d798c8164b3a56cd",
-    "sha256_excel": "50e53451247d7b29a391e2a90521abf1ea0341c1c0b9c1e6e533f2a022406899"
+    "sha256_excel": "a449fde525b1725d743afc4ee26de7767fe31e5b9de401a85685c31dd89e234f"
 }
