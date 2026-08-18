@@ -1,0 +1,28 @@
+{
+    "proyecto": "Consolidado de indicadores educativos provinciales",
+    "fecha_ejecucion": "2026-08-18T01:01:54",
+    "archivos_fuente_procesados": [
+        "catalogo_provincias.csv",
+        "matriculas.csv",
+        "becas.xlsx",
+        "vulnerabilidad.json"
+    ],
+    "registros_leidos": {
+        "catalogo_provincias": 5,
+        "matriculas": 4,
+        "becas": 4,
+        "vulnerabilidad": 4
+    },
+    "registros_descartados": 0,
+    "claves_sin_correspondencia": {
+        "matriculas": 1,
+        "becas": 1,
+        "vulnerabilidad": 1
+    },
+    "registros_consolidados": 5,
+    "columnas_consolidado": 10,
+    "archivo_salida_csv": "/content/drive/MyDrive/Proyecto_semana_3/data/processed/consolidado_becas_provincia_202608.csv",
+    "archivo_salida_excel": "/content/drive/MyDrive/Proyecto_semana_3/visualizations/tablero_indicadores_202608.xlsx",
+    "sha256_csv": "29be6ae7be40836100b0d3eae6bdefe3babdcee7265f7e45d798c8164b3a56cd",
+    "sha256_excel": "50e53451247d7b29a391e2a90521abf1ea0341c1c0b9c1e6e533f2a022406899"
+}

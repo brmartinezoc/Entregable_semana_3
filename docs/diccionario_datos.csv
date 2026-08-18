@@ -1,0 +1,11 @@
+nombre_variable,tipo_dato,descripcion,fuente
+cod_provincia,string (2 dígitos),Código territorial estandarizado con zfill(2). Clave de integración.,Las 4 fuentes
+provincia,string,Nombre oficial de la provincia.,Catálogo
+estudiantes_matriculados,float,Estudiantes matriculados en el periodo. 0 si no hay reporte.,Matrículas CSV
+universidades_activas,float,Universidades activas en la provincia. 0 si no hay reporte.,Matrículas CSV
+becas_solicitadas,float,Becas solicitadas en el periodo. 0 si no hay reporte.,Becas Excel
+becas_otorgadas,float,Becas otorgadas en el periodo.,Becas Excel
+indice_vulnerabilidad,float (0-1),Índice de vulnerabilidad social. 0 si no hay reporte.,Vulnerabilidad JSON
+zona_prioritaria,string / nulo,'Sí'/'No'. Nulo si no hay reporte de vulnerabilidad ese mes.,Vulnerabilidad JSON
+tasa_becas_otorgadas,float (%),becas_otorgadas / becas_solicitadas * 100.,Derivada
+estudiantes_por_universidad,float,estudiantes_matriculados / universidades_activas.,Derivada

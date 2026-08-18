@@ -1,0 +1,6 @@
+cod_provincia,provincia,estudiantes_matriculados,universidades_activas,becas_solicitadas,becas_otorgadas,indice_vulnerabilidad,zona_prioritaria,tasa_becas_otorgadas,estudiantes_por_universidad
+01,Azuay,45000.0,4.0,3100.0,1200.0,0.28,No,38.71,11250.0
+09,Guayas,120000.0,8.0,9500.0,3800.0,0.54,Sí,40.0,15000.0
+17,Pichincha,135000.0,9.0,11000.0,5200.0,0.31,No,47.27,15000.0
+11,Loja,22000.0,2.0,1800.0,900.0,0.62,Sí,50.0,11000.0
+20,Galápagos,0.0,0.0,0.0,0.0,0.0,,0.0,0.0
